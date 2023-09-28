@@ -14,4 +14,6 @@
 # example
 > rule: If the name of a class contains HelloWord, the class must have a method called helloword.  
 
+[video: https://www.bilibili.com/video/BV1uN411E7TE/](https://www.bilibili.com/video/BV1uN411E7TE/)
+
 
